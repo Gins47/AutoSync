@@ -1,0 +1,39 @@
+services:
+  redis:
+    image: redis:8.10.3-alpine
+    ports:
+      - "6380:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  redis-insight:
+    image: redis/redisinsight:latest
+    ports:
+      - "5541:5540"
+    depends_on:
+      redis:
+        condition: service_healthy
+    volumes:
+      - redis-insight-data:/data
+  postgres:
+    image: pgvector/pgvector:0.8.6-pg18
+    container_name: autosync-postgres
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_USER: autosync
+      POSTGRES_PASSWORD: autosync_dev
+      POSTGRES_DB: autosync_db
+
+    ports:
+      - "5433:5432"
+
+    volumes:
+      - autosync_postgres_data:/var/lib/postgresql
+      - ./infra/postgresql/init.sql:/docker-entrypoint-initdb.d/init.sql
+
+volumes:
+  autosync_postgres_data:
+  redis-insight-data:
