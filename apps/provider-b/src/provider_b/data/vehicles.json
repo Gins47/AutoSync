@@ -1,0 +1,3707 @@
+{
+  "dataset_version": "1.0",
+  "provider": "provider_b",
+  "generated_at": "2026-11-17T00:00:00Z",
+  "vehicles": [
+    {
+      "listing_id": "PB-0001",
+      "vehicle": {
+        "vin": "WBA00000000000001",
+        "make": "BMW",
+        "model_name": "3 Series",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 36,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 46157,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-001",
+        "name": "Synthetic PB Dealer 001"
+      },
+      "location": {
+        "city": "München",
+        "postal_code": "80331",
+        "state": "Bayern",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0002",
+      "vehicle": {
+        "vin": "WBA00000000000002",
+        "make": "BMW",
+        "model_name": "i4",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 97,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 55851,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-002",
+        "name": "Synthetic PB Dealer 002"
+      },
+      "location": {
+        "city": "Berlin",
+        "postal_code": "10115",
+        "state": "Berlin",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0003",
+      "vehicle": {
+        "vin": "WBA00000000000003",
+        "make": "BMW",
+        "model_name": "3 Series",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 59,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 46589,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-003",
+        "name": "Synthetic PB Dealer 003"
+      },
+      "location": {
+        "city": "Hamburg",
+        "postal_code": "20095",
+        "state": "Hamburg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0004",
+      "vehicle": {
+        "vin": "WBA00000000000004",
+        "make": "BMW",
+        "model_name": "i4",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 85,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 54515,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-004",
+        "name": "Synthetic PB Dealer 004"
+      },
+      "location": {
+        "city": "Frankfurt am Main",
+        "postal_code": "60311",
+        "state": "Hessen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0005",
+      "vehicle": {
+        "vin": "WBA00000000000005",
+        "make": "BMW",
+        "model_name": "3 Series",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 12,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 48860,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-005",
+        "name": "Synthetic PB Dealer 005"
+      },
+      "location": {
+        "city": "Stuttgart",
+        "postal_code": "70173",
+        "state": "Baden-Württemberg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0006",
+      "vehicle": {
+        "vin": "WBA00000000000006",
+        "make": "BMW",
+        "model_name": "i4",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 76,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 54856,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-006",
+        "name": "Synthetic PB Dealer 006"
+      },
+      "location": {
+        "city": "Köln",
+        "postal_code": "50667",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0007",
+      "vehicle": {
+        "vin": "WBA00000000000007",
+        "make": "BMW",
+        "model_name": "3 Series",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 77,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 48040,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-007",
+        "name": "Synthetic PB Dealer 007"
+      },
+      "location": {
+        "city": "Düsseldorf",
+        "postal_code": "40213",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0008",
+      "vehicle": {
+        "vin": "WBA00000000000008",
+        "make": "BMW",
+        "model_name": "i4",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 65,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 53078,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-008",
+        "name": "Synthetic PB Dealer 008"
+      },
+      "location": {
+        "city": "Leipzig",
+        "postal_code": "04109",
+        "state": "Sachsen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0009",
+      "vehicle": {
+        "vin": "WBA00000000000009",
+        "make": "BMW",
+        "model_name": "3 Series",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 73,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 47771,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-001",
+        "name": "Synthetic PB Dealer 001"
+      },
+      "location": {
+        "city": "München",
+        "postal_code": "80331",
+        "state": "Bayern",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0010",
+      "vehicle": {
+        "vin": "WBA00000000000010",
+        "make": "BMW",
+        "model_name": "i4",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 79,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 54525,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-002",
+        "name": "Synthetic PB Dealer 002"
+      },
+      "location": {
+        "city": "Berlin",
+        "postal_code": "10115",
+        "state": "Berlin",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0011",
+      "vehicle": {
+        "vin": "WBA00000000001011",
+        "make": "BMW",
+        "model_name": "3 Series",
+        "year": 2025,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2025-12-12"
+        },
+        "odometer": {
+          "value": 17223,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 44631,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-003",
+        "name": "Synthetic PB Dealer 003"
+      },
+      "location": {
+        "city": "Hamburg",
+        "postal_code": "20095",
+        "state": "Hamburg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0012",
+      "vehicle": {
+        "vin": "WBA00000000001012",
+        "make": "BMW",
+        "model_name": "i4",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-03-01"
+        },
+        "odometer": {
+          "value": 4891,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 48721,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-004",
+        "name": "Synthetic PB Dealer 004"
+      },
+      "location": {
+        "city": "Frankfurt am Main",
+        "postal_code": "60311",
+        "state": "Hessen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0013",
+      "vehicle": {
+        "vin": "WBA00000000001013",
+        "make": "BMW",
+        "model_name": "3 Series",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-07-26"
+        },
+        "odometer": {
+          "value": 7081,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 44359,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-005",
+        "name": "Synthetic PB Dealer 005"
+      },
+      "location": {
+        "city": "Stuttgart",
+        "postal_code": "70173",
+        "state": "Baden-Württemberg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0014",
+      "vehicle": {
+        "vin": "WBA00000000001014",
+        "make": "BMW",
+        "model_name": "i4",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-03-10"
+        },
+        "odometer": {
+          "value": 6137,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 48628,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-006",
+        "name": "Synthetic PB Dealer 006"
+      },
+      "location": {
+        "city": "Köln",
+        "postal_code": "50667",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0015",
+      "vehicle": {
+        "vin": "WBA00000000001015",
+        "make": "BMW",
+        "model_name": "3 Series",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-06-28"
+        },
+        "odometer": {
+          "value": 19252,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 43098,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-007",
+        "name": "Synthetic PB Dealer 007"
+      },
+      "location": {
+        "city": "Düsseldorf",
+        "postal_code": "40213",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0016",
+      "vehicle": {
+        "vin": "WBA00000000001016",
+        "make": "BMW",
+        "model_name": "i4",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-07-15"
+        },
+        "odometer": {
+          "value": 15676,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 51163,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-008",
+        "name": "Synthetic PB Dealer 008"
+      },
+      "location": {
+        "city": "Leipzig",
+        "postal_code": "04109",
+        "state": "Sachsen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0017",
+      "vehicle": {
+        "vin": "WBA00000000001017",
+        "make": "BMW",
+        "model_name": "3 Series",
+        "year": 2025,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2025-11-17"
+        },
+        "odometer": {
+          "value": 11910,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 43075,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-001",
+        "name": "Synthetic PB Dealer 001"
+      },
+      "location": {
+        "city": "München",
+        "postal_code": "80331",
+        "state": "Bayern",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0018",
+      "vehicle": {
+        "vin": "WBA00000000001018",
+        "make": "BMW",
+        "model_name": "i4",
+        "year": 2025,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2025-11-28"
+        },
+        "odometer": {
+          "value": 15351,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 48744,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-002",
+        "name": "Synthetic PB Dealer 002"
+      },
+      "location": {
+        "city": "Berlin",
+        "postal_code": "10115",
+        "state": "Berlin",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0019",
+      "vehicle": {
+        "vin": "WBA00000000001019",
+        "make": "BMW",
+        "model_name": "3 Series",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-08-17"
+        },
+        "odometer": {
+          "value": 21981,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 41200,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-003",
+        "name": "Synthetic PB Dealer 003"
+      },
+      "location": {
+        "city": "Hamburg",
+        "postal_code": "20095",
+        "state": "Hamburg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0020",
+      "vehicle": {
+        "vin": "WBA00000000001020",
+        "make": "BMW",
+        "model_name": "i4",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-08-18"
+        },
+        "odometer": {
+          "value": 5012,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 48764,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-004",
+        "name": "Synthetic PB Dealer 004"
+      },
+      "location": {
+        "city": "Frankfurt am Main",
+        "postal_code": "60311",
+        "state": "Hessen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0021",
+      "vehicle": {
+        "vin": "WAU00000000000021",
+        "make": "Audi",
+        "model_name": "A3",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 21,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 39436,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-005",
+        "name": "Synthetic PB Dealer 005"
+      },
+      "location": {
+        "city": "Berlin",
+        "postal_code": "10115",
+        "state": "Berlin",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0022",
+      "vehicle": {
+        "vin": "WAU00000000000022",
+        "make": "Audi",
+        "model_name": "Q4 e-tron",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 35,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 50213,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-006",
+        "name": "Synthetic PB Dealer 006"
+      },
+      "location": {
+        "city": "Hamburg",
+        "postal_code": "20095",
+        "state": "Hamburg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0023",
+      "vehicle": {
+        "vin": "WAU00000000000023",
+        "make": "Audi",
+        "model_name": "A3",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 9,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 39640,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-007",
+        "name": "Synthetic PB Dealer 007"
+      },
+      "location": {
+        "city": "Frankfurt am Main",
+        "postal_code": "60311",
+        "state": "Hessen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0024",
+      "vehicle": {
+        "vin": "WAU00000000000024",
+        "make": "Audi",
+        "model_name": "Q4 e-tron",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 79,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 51139,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-008",
+        "name": "Synthetic PB Dealer 008"
+      },
+      "location": {
+        "city": "Stuttgart",
+        "postal_code": "70173",
+        "state": "Baden-Württemberg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0025",
+      "vehicle": {
+        "vin": "WAU00000000000025",
+        "make": "Audi",
+        "model_name": "A3",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 74,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 36422,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-001",
+        "name": "Synthetic PB Dealer 001"
+      },
+      "location": {
+        "city": "Köln",
+        "postal_code": "50667",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0026",
+      "vehicle": {
+        "vin": "WAU00000000000026",
+        "make": "Audi",
+        "model_name": "Q4 e-tron",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 83,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 51678,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-002",
+        "name": "Synthetic PB Dealer 002"
+      },
+      "location": {
+        "city": "Düsseldorf",
+        "postal_code": "40213",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0027",
+      "vehicle": {
+        "vin": "WAU00000000000027",
+        "make": "Audi",
+        "model_name": "A3",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 7,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 38782,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-003",
+        "name": "Synthetic PB Dealer 003"
+      },
+      "location": {
+        "city": "Leipzig",
+        "postal_code": "04109",
+        "state": "Sachsen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0028",
+      "vehicle": {
+        "vin": "WAU00000000000028",
+        "make": "Audi",
+        "model_name": "Q4 e-tron",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 79,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 49385,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-004",
+        "name": "Synthetic PB Dealer 004"
+      },
+      "location": {
+        "city": "München",
+        "postal_code": "80331",
+        "state": "Bayern",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0029",
+      "vehicle": {
+        "vin": "WAU00000000000029",
+        "make": "Audi",
+        "model_name": "A3",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 100,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 37873,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-005",
+        "name": "Synthetic PB Dealer 005"
+      },
+      "location": {
+        "city": "Berlin",
+        "postal_code": "10115",
+        "state": "Berlin",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0030",
+      "vehicle": {
+        "vin": "WAU00000000000030",
+        "make": "Audi",
+        "model_name": "Q4 e-tron",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 92,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 51650,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-006",
+        "name": "Synthetic PB Dealer 006"
+      },
+      "location": {
+        "city": "Hamburg",
+        "postal_code": "20095",
+        "state": "Hamburg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0031",
+      "vehicle": {
+        "vin": "WAU00000000001031",
+        "make": "Audi",
+        "model_name": "A3",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-04-02"
+        },
+        "odometer": {
+          "value": 20330,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 32352,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-007",
+        "name": "Synthetic PB Dealer 007"
+      },
+      "location": {
+        "city": "Frankfurt am Main",
+        "postal_code": "60311",
+        "state": "Hessen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0032",
+      "vehicle": {
+        "vin": "WAU00000000001032",
+        "make": "Audi",
+        "model_name": "Q4 e-tron",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-02-06"
+        },
+        "odometer": {
+          "value": 7139,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 44683,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-008",
+        "name": "Synthetic PB Dealer 008"
+      },
+      "location": {
+        "city": "Stuttgart",
+        "postal_code": "70173",
+        "state": "Baden-Württemberg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0033",
+      "vehicle": {
+        "vin": "WAU00000000001033",
+        "make": "Audi",
+        "model_name": "A3",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-08-08"
+        },
+        "odometer": {
+          "value": 13470,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 34198,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-001",
+        "name": "Synthetic PB Dealer 001"
+      },
+      "location": {
+        "city": "Köln",
+        "postal_code": "50667",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0034",
+      "vehicle": {
+        "vin": "WAU00000000001034",
+        "make": "Audi",
+        "model_name": "Q4 e-tron",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-08-24"
+        },
+        "odometer": {
+          "value": 22379,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 47589,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-002",
+        "name": "Synthetic PB Dealer 002"
+      },
+      "location": {
+        "city": "Düsseldorf",
+        "postal_code": "40213",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0035",
+      "vehicle": {
+        "vin": "WAU00000000001035",
+        "make": "Audi",
+        "model_name": "A3",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-05-04"
+        },
+        "odometer": {
+          "value": 9095,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 32507,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-003",
+        "name": "Synthetic PB Dealer 003"
+      },
+      "location": {
+        "city": "Leipzig",
+        "postal_code": "04109",
+        "state": "Sachsen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0036",
+      "vehicle": {
+        "vin": "WAU00000000001036",
+        "make": "Audi",
+        "model_name": "Q4 e-tron",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-08-13"
+        },
+        "odometer": {
+          "value": 21086,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 47969,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-004",
+        "name": "Synthetic PB Dealer 004"
+      },
+      "location": {
+        "city": "München",
+        "postal_code": "80331",
+        "state": "Bayern",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0037",
+      "vehicle": {
+        "vin": "WAU00000000001037",
+        "make": "Audi",
+        "model_name": "A3",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-07-22"
+        },
+        "odometer": {
+          "value": 19217,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 32216,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-005",
+        "name": "Synthetic PB Dealer 005"
+      },
+      "location": {
+        "city": "Berlin",
+        "postal_code": "10115",
+        "state": "Berlin",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0038",
+      "vehicle": {
+        "vin": "WAU00000000001038",
+        "make": "Audi",
+        "model_name": "Q4 e-tron",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-03-17"
+        },
+        "odometer": {
+          "value": 17221,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 46929,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-006",
+        "name": "Synthetic PB Dealer 006"
+      },
+      "location": {
+        "city": "Hamburg",
+        "postal_code": "20095",
+        "state": "Hamburg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0039",
+      "vehicle": {
+        "vin": "WAU00000000001039",
+        "make": "Audi",
+        "model_name": "A3",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-08-28"
+        },
+        "odometer": {
+          "value": 16596,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 32937,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-007",
+        "name": "Synthetic PB Dealer 007"
+      },
+      "location": {
+        "city": "Frankfurt am Main",
+        "postal_code": "60311",
+        "state": "Hessen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0040",
+      "vehicle": {
+        "vin": "WAU00000000001040",
+        "make": "Audi",
+        "model_name": "Q4 e-tron",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-08-07"
+        },
+        "odometer": {
+          "value": 7166,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 45466,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-008",
+        "name": "Synthetic PB Dealer 008"
+      },
+      "location": {
+        "city": "Stuttgart",
+        "postal_code": "70173",
+        "state": "Baden-Württemberg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0041",
+      "vehicle": {
+        "vin": "WDD00000000000041",
+        "make": "Mercedes-Benz",
+        "model_name": "C-Class",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 11,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "diesel",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 54641,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-001",
+        "name": "Synthetic PB Dealer 001"
+      },
+      "location": {
+        "city": "Hamburg",
+        "postal_code": "20095",
+        "state": "Hamburg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0042",
+      "vehicle": {
+        "vin": "WDD00000000000042",
+        "make": "Mercedes-Benz",
+        "model_name": "GLA",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 85,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 46577,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-002",
+        "name": "Synthetic PB Dealer 002"
+      },
+      "location": {
+        "city": "Frankfurt am Main",
+        "postal_code": "60311",
+        "state": "Hessen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0043",
+      "vehicle": {
+        "vin": "WDD00000000000043",
+        "make": "Mercedes-Benz",
+        "model_name": "C-Class",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 19,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "diesel",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 54994,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-003",
+        "name": "Synthetic PB Dealer 003"
+      },
+      "location": {
+        "city": "Stuttgart",
+        "postal_code": "70173",
+        "state": "Baden-Württemberg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0044",
+      "vehicle": {
+        "vin": "WDD00000000000044",
+        "make": "Mercedes-Benz",
+        "model_name": "GLA",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 39,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 45351,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-004",
+        "name": "Synthetic PB Dealer 004"
+      },
+      "location": {
+        "city": "Köln",
+        "postal_code": "50667",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0045",
+      "vehicle": {
+        "vin": "WDD00000000000045",
+        "make": "Mercedes-Benz",
+        "model_name": "C-Class",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 88,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "diesel",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 52446,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-005",
+        "name": "Synthetic PB Dealer 005"
+      },
+      "location": {
+        "city": "Düsseldorf",
+        "postal_code": "40213",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0046",
+      "vehicle": {
+        "vin": "WDD00000000000046",
+        "make": "Mercedes-Benz",
+        "model_name": "GLA",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 54,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 45192,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-006",
+        "name": "Synthetic PB Dealer 006"
+      },
+      "location": {
+        "city": "Leipzig",
+        "postal_code": "04109",
+        "state": "Sachsen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0047",
+      "vehicle": {
+        "vin": "WDD00000000000047",
+        "make": "Mercedes-Benz",
+        "model_name": "C-Class",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 75,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "diesel",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 53814,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-007",
+        "name": "Synthetic PB Dealer 007"
+      },
+      "location": {
+        "city": "München",
+        "postal_code": "80331",
+        "state": "Bayern",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0048",
+      "vehicle": {
+        "vin": "WDD00000000000048",
+        "make": "Mercedes-Benz",
+        "model_name": "GLA",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 18,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 43155,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-008",
+        "name": "Synthetic PB Dealer 008"
+      },
+      "location": {
+        "city": "Berlin",
+        "postal_code": "10115",
+        "state": "Berlin",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0049",
+      "vehicle": {
+        "vin": "WDD00000000000049",
+        "make": "Mercedes-Benz",
+        "model_name": "C-Class",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 13,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "diesel",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 52010,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-001",
+        "name": "Synthetic PB Dealer 001"
+      },
+      "location": {
+        "city": "Hamburg",
+        "postal_code": "20095",
+        "state": "Hamburg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0050",
+      "vehicle": {
+        "vin": "WDD00000000000050",
+        "make": "Mercedes-Benz",
+        "model_name": "GLA",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 15,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 46700,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-002",
+        "name": "Synthetic PB Dealer 002"
+      },
+      "location": {
+        "city": "Frankfurt am Main",
+        "postal_code": "60311",
+        "state": "Hessen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0051",
+      "vehicle": {
+        "vin": "WDD00000000001051",
+        "make": "Mercedes-Benz",
+        "model_name": "C-Class",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-07-16"
+        },
+        "odometer": {
+          "value": 3558,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "diesel",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 50008,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-003",
+        "name": "Synthetic PB Dealer 003"
+      },
+      "location": {
+        "city": "Stuttgart",
+        "postal_code": "70173",
+        "state": "Baden-Württemberg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0052",
+      "vehicle": {
+        "vin": "WDD00000000001052",
+        "make": "Mercedes-Benz",
+        "model_name": "GLA",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-03-30"
+        },
+        "odometer": {
+          "value": 20443,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 38485,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-004",
+        "name": "Synthetic PB Dealer 004"
+      },
+      "location": {
+        "city": "Köln",
+        "postal_code": "50667",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0053",
+      "vehicle": {
+        "vin": "WDD00000000001053",
+        "make": "Mercedes-Benz",
+        "model_name": "C-Class",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-01-06"
+        },
+        "odometer": {
+          "value": 17949,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "diesel",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 48060,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-005",
+        "name": "Synthetic PB Dealer 005"
+      },
+      "location": {
+        "city": "Düsseldorf",
+        "postal_code": "40213",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0054",
+      "vehicle": {
+        "vin": "WDD00000000001054",
+        "make": "Mercedes-Benz",
+        "model_name": "GLA",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-03-28"
+        },
+        "odometer": {
+          "value": 15635,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 41511,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-006",
+        "name": "Synthetic PB Dealer 006"
+      },
+      "location": {
+        "city": "Leipzig",
+        "postal_code": "04109",
+        "state": "Sachsen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0055",
+      "vehicle": {
+        "vin": "WDD00000000001055",
+        "make": "Mercedes-Benz",
+        "model_name": "C-Class",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-08-05"
+        },
+        "odometer": {
+          "value": 4094,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "diesel",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 49917,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-007",
+        "name": "Synthetic PB Dealer 007"
+      },
+      "location": {
+        "city": "München",
+        "postal_code": "80331",
+        "state": "Bayern",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0056",
+      "vehicle": {
+        "vin": "WDD00000000001056",
+        "make": "Mercedes-Benz",
+        "model_name": "GLA",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-08-02"
+        },
+        "odometer": {
+          "value": 9753,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 40939,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-008",
+        "name": "Synthetic PB Dealer 008"
+      },
+      "location": {
+        "city": "Berlin",
+        "postal_code": "10115",
+        "state": "Berlin",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0057",
+      "vehicle": {
+        "vin": "WDD00000000001057",
+        "make": "Mercedes-Benz",
+        "model_name": "C-Class",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-02-23"
+        },
+        "odometer": {
+          "value": 21862,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "diesel",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 47794,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-001",
+        "name": "Synthetic PB Dealer 001"
+      },
+      "location": {
+        "city": "Hamburg",
+        "postal_code": "20095",
+        "state": "Hamburg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0058",
+      "vehicle": {
+        "vin": "WDD00000000001058",
+        "make": "Mercedes-Benz",
+        "model_name": "GLA",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-02-24"
+        },
+        "odometer": {
+          "value": 22472,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 39066,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-002",
+        "name": "Synthetic PB Dealer 002"
+      },
+      "location": {
+        "city": "Frankfurt am Main",
+        "postal_code": "60311",
+        "state": "Hessen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0059",
+      "vehicle": {
+        "vin": "WDD00000000001059",
+        "make": "Mercedes-Benz",
+        "model_name": "C-Class",
+        "year": 2025,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2025-11-22"
+        },
+        "odometer": {
+          "value": 13726,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "diesel",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 48674,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-003",
+        "name": "Synthetic PB Dealer 003"
+      },
+      "location": {
+        "city": "Stuttgart",
+        "postal_code": "70173",
+        "state": "Baden-Württemberg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0060",
+      "vehicle": {
+        "vin": "WDD00000000001060",
+        "make": "Mercedes-Benz",
+        "model_name": "GLA",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-02-27"
+        },
+        "odometer": {
+          "value": 4698,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 39421,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-004",
+        "name": "Synthetic PB Dealer 004"
+      },
+      "location": {
+        "city": "Köln",
+        "postal_code": "50667",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0061",
+      "vehicle": {
+        "vin": "5YJ00000000000061",
+        "make": "Tesla",
+        "model_name": "Model 3",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 68,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 41761,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-005",
+        "name": "Synthetic PB Dealer 005"
+      },
+      "location": {
+        "city": "Frankfurt am Main",
+        "postal_code": "60311",
+        "state": "Hessen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0062",
+      "vehicle": {
+        "vin": "5YJ00000000000062",
+        "make": "Tesla",
+        "model_name": "Model Y",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 100,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 47728,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-006",
+        "name": "Synthetic PB Dealer 006"
+      },
+      "location": {
+        "city": "Stuttgart",
+        "postal_code": "70173",
+        "state": "Baden-Württemberg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0063",
+      "vehicle": {
+        "vin": "5YJ00000000000063",
+        "make": "Tesla",
+        "model_name": "Model 3",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 24,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 44388,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-007",
+        "name": "Synthetic PB Dealer 007"
+      },
+      "location": {
+        "city": "Köln",
+        "postal_code": "50667",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0064",
+      "vehicle": {
+        "vin": "5YJ00000000000064",
+        "make": "Tesla",
+        "model_name": "Model Y",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 94,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 49892,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-008",
+        "name": "Synthetic PB Dealer 008"
+      },
+      "location": {
+        "city": "Düsseldorf",
+        "postal_code": "40213",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0065",
+      "vehicle": {
+        "vin": "5YJ00000000000065",
+        "make": "Tesla",
+        "model_name": "Model 3",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 6,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 44952,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-001",
+        "name": "Synthetic PB Dealer 001"
+      },
+      "location": {
+        "city": "Leipzig",
+        "postal_code": "04109",
+        "state": "Sachsen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0066",
+      "vehicle": {
+        "vin": "5YJ00000000000066",
+        "make": "Tesla",
+        "model_name": "Model Y",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 29,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 49742,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-002",
+        "name": "Synthetic PB Dealer 002"
+      },
+      "location": {
+        "city": "München",
+        "postal_code": "80331",
+        "state": "Bayern",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0067",
+      "vehicle": {
+        "vin": "5YJ00000000000067",
+        "make": "Tesla",
+        "model_name": "Model 3",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 38,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 44927,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-003",
+        "name": "Synthetic PB Dealer 003"
+      },
+      "location": {
+        "city": "Berlin",
+        "postal_code": "10115",
+        "state": "Berlin",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0068",
+      "vehicle": {
+        "vin": "5YJ00000000000068",
+        "make": "Tesla",
+        "model_name": "Model Y",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 44,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 47909,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-004",
+        "name": "Synthetic PB Dealer 004"
+      },
+      "location": {
+        "city": "Hamburg",
+        "postal_code": "20095",
+        "state": "Hamburg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0069",
+      "vehicle": {
+        "vin": "5YJ00000000000069",
+        "make": "Tesla",
+        "model_name": "Model 3",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 99,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 41769,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-005",
+        "name": "Synthetic PB Dealer 005"
+      },
+      "location": {
+        "city": "Frankfurt am Main",
+        "postal_code": "60311",
+        "state": "Hessen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0070",
+      "vehicle": {
+        "vin": "5YJ00000000000070",
+        "make": "Tesla",
+        "model_name": "Model Y",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 49,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 47886,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-006",
+        "name": "Synthetic PB Dealer 006"
+      },
+      "location": {
+        "city": "Stuttgart",
+        "postal_code": "70173",
+        "state": "Baden-Württemberg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0071",
+      "vehicle": {
+        "vin": "5YJ00000000001071",
+        "make": "Tesla",
+        "model_name": "Model 3",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-03-03"
+        },
+        "odometer": {
+          "value": 4988,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 36921,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-007",
+        "name": "Synthetic PB Dealer 007"
+      },
+      "location": {
+        "city": "Köln",
+        "postal_code": "50667",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0072",
+      "vehicle": {
+        "vin": "5YJ00000000001072",
+        "make": "Tesla",
+        "model_name": "Model Y",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-01-27"
+        },
+        "odometer": {
+          "value": 5006,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 44053,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-008",
+        "name": "Synthetic PB Dealer 008"
+      },
+      "location": {
+        "city": "Düsseldorf",
+        "postal_code": "40213",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0073",
+      "vehicle": {
+        "vin": "5YJ00000000001073",
+        "make": "Tesla",
+        "model_name": "Model 3",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-07-31"
+        },
+        "odometer": {
+          "value": 3778,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 36111,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-001",
+        "name": "Synthetic PB Dealer 001"
+      },
+      "location": {
+        "city": "Leipzig",
+        "postal_code": "04109",
+        "state": "Sachsen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0074",
+      "vehicle": {
+        "vin": "5YJ00000000001074",
+        "make": "Tesla",
+        "model_name": "Model Y",
+        "year": 2025,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2025-12-13"
+        },
+        "odometer": {
+          "value": 23094,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 45526,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-002",
+        "name": "Synthetic PB Dealer 002"
+      },
+      "location": {
+        "city": "München",
+        "postal_code": "80331",
+        "state": "Bayern",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0075",
+      "vehicle": {
+        "vin": "5YJ00000000001075",
+        "make": "Tesla",
+        "model_name": "Model 3",
+        "year": 2025,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2025-12-31"
+        },
+        "odometer": {
+          "value": 19503,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 39637,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-003",
+        "name": "Synthetic PB Dealer 003"
+      },
+      "location": {
+        "city": "Berlin",
+        "postal_code": "10115",
+        "state": "Berlin",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0076",
+      "vehicle": {
+        "vin": "5YJ00000000001076",
+        "make": "Tesla",
+        "model_name": "Model Y",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-01-03"
+        },
+        "odometer": {
+          "value": 6654,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 45895,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-004",
+        "name": "Synthetic PB Dealer 004"
+      },
+      "location": {
+        "city": "Hamburg",
+        "postal_code": "20095",
+        "state": "Hamburg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0077",
+      "vehicle": {
+        "vin": "5YJ00000000001077",
+        "make": "Tesla",
+        "model_name": "Model 3",
+        "year": 2025,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2025-11-26"
+        },
+        "odometer": {
+          "value": 11634,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 37415,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-005",
+        "name": "Synthetic PB Dealer 005"
+      },
+      "location": {
+        "city": "Frankfurt am Main",
+        "postal_code": "60311",
+        "state": "Hessen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0078",
+      "vehicle": {
+        "vin": "5YJ00000000001078",
+        "make": "Tesla",
+        "model_name": "Model Y",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-05-29"
+        },
+        "odometer": {
+          "value": 17708,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 42532,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-006",
+        "name": "Synthetic PB Dealer 006"
+      },
+      "location": {
+        "city": "Stuttgart",
+        "postal_code": "70173",
+        "state": "Baden-Württemberg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0079",
+      "vehicle": {
+        "vin": "5YJ00000000001079",
+        "make": "Tesla",
+        "model_name": "Model 3",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-03-02"
+        },
+        "odometer": {
+          "value": 11165,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 36633,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-007",
+        "name": "Synthetic PB Dealer 007"
+      },
+      "location": {
+        "city": "Köln",
+        "postal_code": "50667",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0080",
+      "vehicle": {
+        "vin": "5YJ00000000001080",
+        "make": "Tesla",
+        "model_name": "Model Y",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-09-15"
+        },
+        "odometer": {
+          "value": 10193,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 42444,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-008",
+        "name": "Synthetic PB Dealer 008"
+      },
+      "location": {
+        "city": "Düsseldorf",
+        "postal_code": "40213",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0081",
+      "vehicle": {
+        "vin": "WVW00000000000081",
+        "make": "Volkswagen",
+        "model_name": "Golf",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 72,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "manual"
+        }
+      },
+      "pricing": {
+        "amount": 29510,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-001",
+        "name": "Synthetic PB Dealer 001"
+      },
+      "location": {
+        "city": "Stuttgart",
+        "postal_code": "70173",
+        "state": "Baden-Württemberg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0082",
+      "vehicle": {
+        "vin": "WVW00000000000082",
+        "make": "Volkswagen",
+        "model_name": "ID.3",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 53,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 40549,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-002",
+        "name": "Synthetic PB Dealer 002"
+      },
+      "location": {
+        "city": "Köln",
+        "postal_code": "50667",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0083",
+      "vehicle": {
+        "vin": "WVW00000000000083",
+        "make": "Volkswagen",
+        "model_name": "Golf",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 48,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "manual"
+        }
+      },
+      "pricing": {
+        "amount": 29823,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-003",
+        "name": "Synthetic PB Dealer 003"
+      },
+      "location": {
+        "city": "Düsseldorf",
+        "postal_code": "40213",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0084",
+      "vehicle": {
+        "vin": "WVW00000000000084",
+        "make": "Volkswagen",
+        "model_name": "ID.3",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 13,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 39741,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-004",
+        "name": "Synthetic PB Dealer 004"
+      },
+      "location": {
+        "city": "Leipzig",
+        "postal_code": "04109",
+        "state": "Sachsen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0085",
+      "vehicle": {
+        "vin": "WVW00000000000085",
+        "make": "Volkswagen",
+        "model_name": "Golf",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 23,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "manual"
+        }
+      },
+      "pricing": {
+        "amount": 29060,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-005",
+        "name": "Synthetic PB Dealer 005"
+      },
+      "location": {
+        "city": "München",
+        "postal_code": "80331",
+        "state": "Bayern",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0086",
+      "vehicle": {
+        "vin": "WVW00000000000086",
+        "make": "Volkswagen",
+        "model_name": "ID.3",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 14,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 39540,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-006",
+        "name": "Synthetic PB Dealer 006"
+      },
+      "location": {
+        "city": "Berlin",
+        "postal_code": "10115",
+        "state": "Berlin",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0087",
+      "vehicle": {
+        "vin": "WVW00000000000087",
+        "make": "Volkswagen",
+        "model_name": "Golf",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 40,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "manual"
+        }
+      },
+      "pricing": {
+        "amount": 30345,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-007",
+        "name": "Synthetic PB Dealer 007"
+      },
+      "location": {
+        "city": "Hamburg",
+        "postal_code": "20095",
+        "state": "Hamburg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0088",
+      "vehicle": {
+        "vin": "WVW00000000000088",
+        "make": "Volkswagen",
+        "model_name": "ID.3",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 68,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 39069,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-008",
+        "name": "Synthetic PB Dealer 008"
+      },
+      "location": {
+        "city": "Frankfurt am Main",
+        "postal_code": "60311",
+        "state": "Hessen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0089",
+      "vehicle": {
+        "vin": "WVW00000000000089",
+        "make": "Volkswagen",
+        "model_name": "Golf",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 69,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "manual"
+        }
+      },
+      "pricing": {
+        "amount": 29548,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-001",
+        "name": "Synthetic PB Dealer 001"
+      },
+      "location": {
+        "city": "Stuttgart",
+        "postal_code": "70173",
+        "state": "Baden-Württemberg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0090",
+      "vehicle": {
+        "vin": "WVW00000000000090",
+        "make": "Volkswagen",
+        "model_name": "ID.3",
+        "year": 2026,
+        "category": "NEUWAGEN",
+        "registration": {
+          "first_registered_on": null
+        },
+        "odometer": {
+          "value": 19,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 40357,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-002",
+        "name": "Synthetic PB Dealer 002"
+      },
+      "location": {
+        "city": "Köln",
+        "postal_code": "50667",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0091",
+      "vehicle": {
+        "vin": "WVW00000000001091",
+        "make": "Volkswagen",
+        "model_name": "Golf",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-05-17"
+        },
+        "odometer": {
+          "value": 10749,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "manual"
+        }
+      },
+      "pricing": {
+        "amount": 24817,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-003",
+        "name": "Synthetic PB Dealer 003"
+      },
+      "location": {
+        "city": "Düsseldorf",
+        "postal_code": "40213",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0092",
+      "vehicle": {
+        "vin": "WVW00000000001092",
+        "make": "Volkswagen",
+        "model_name": "ID.3",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-08-27"
+        },
+        "odometer": {
+          "value": 11789,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 33371,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-004",
+        "name": "Synthetic PB Dealer 004"
+      },
+      "location": {
+        "city": "Leipzig",
+        "postal_code": "04109",
+        "state": "Sachsen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0093",
+      "vehicle": {
+        "vin": "WVW00000000001093",
+        "make": "Volkswagen",
+        "model_name": "Golf",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-01-16"
+        },
+        "odometer": {
+          "value": 11954,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "manual"
+        }
+      },
+      "pricing": {
+        "amount": 26864,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-005",
+        "name": "Synthetic PB Dealer 005"
+      },
+      "location": {
+        "city": "München",
+        "postal_code": "80331",
+        "state": "Bayern",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0094",
+      "vehicle": {
+        "vin": "WVW00000000001094",
+        "make": "Volkswagen",
+        "model_name": "ID.3",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-08-12"
+        },
+        "odometer": {
+          "value": 14129,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 34973,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-006",
+        "name": "Synthetic PB Dealer 006"
+      },
+      "location": {
+        "city": "Berlin",
+        "postal_code": "10115",
+        "state": "Berlin",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0095",
+      "vehicle": {
+        "vin": "WVW00000000001095",
+        "make": "Volkswagen",
+        "model_name": "Golf",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-07-08"
+        },
+        "odometer": {
+          "value": 10316,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "manual"
+        }
+      },
+      "pricing": {
+        "amount": 25310,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-007",
+        "name": "Synthetic PB Dealer 007"
+      },
+      "location": {
+        "city": "Hamburg",
+        "postal_code": "20095",
+        "state": "Hamburg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0096",
+      "vehicle": {
+        "vin": "WVW00000000001096",
+        "make": "Volkswagen",
+        "model_name": "ID.3",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-09-13"
+        },
+        "odometer": {
+          "value": 9799,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 35988,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-008",
+        "name": "Synthetic PB Dealer 008"
+      },
+      "location": {
+        "city": "Frankfurt am Main",
+        "postal_code": "60311",
+        "state": "Hessen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0097",
+      "vehicle": {
+        "vin": "WVW00000000001097",
+        "make": "Volkswagen",
+        "model_name": "Golf",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-01-18"
+        },
+        "odometer": {
+          "value": 23983,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "manual"
+        }
+      },
+      "pricing": {
+        "amount": 27974,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-001",
+        "name": "Synthetic PB Dealer 001"
+      },
+      "location": {
+        "city": "Stuttgart",
+        "postal_code": "70173",
+        "state": "Baden-Württemberg",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0098",
+      "vehicle": {
+        "vin": "WVW00000000001098",
+        "make": "Volkswagen",
+        "model_name": "ID.3",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-07-04"
+        },
+        "odometer": {
+          "value": 21661,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 34171,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-002",
+        "name": "Synthetic PB Dealer 002"
+      },
+      "location": {
+        "city": "Köln",
+        "postal_code": "50667",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0099",
+      "vehicle": {
+        "vin": "WVW00000000001099",
+        "make": "Volkswagen",
+        "model_name": "Golf",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-02-03"
+        },
+        "odometer": {
+          "value": 18759,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "petrol",
+          "gearbox": "manual"
+        }
+      },
+      "pricing": {
+        "amount": 25224,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-003",
+        "name": "Synthetic PB Dealer 003"
+      },
+      "location": {
+        "city": "Düsseldorf",
+        "postal_code": "40213",
+        "state": "Nordrhein-Westfalen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    },
+    {
+      "listing_id": "PB-0100",
+      "vehicle": {
+        "vin": "WVW00000000001100",
+        "make": "Volkswagen",
+        "model_name": "ID.3",
+        "year": 2026,
+        "category": "JAHRESWAGEN",
+        "registration": {
+          "first_registered_on": "2026-02-03"
+        },
+        "odometer": {
+          "value": 20973,
+          "unit": "km"
+        },
+        "powertrain": {
+          "fuel": "electric",
+          "gearbox": "automatic"
+        }
+      },
+      "pricing": {
+        "amount": 34261,
+        "currency": "EUR"
+      },
+      "dealer": {
+        "id": "PB-DEALER-004",
+        "name": "Synthetic PB Dealer 004"
+      },
+      "location": {
+        "city": "Leipzig",
+        "postal_code": "04109",
+        "state": "Sachsen",
+        "country_code": "DE"
+      },
+      "status": "active",
+      "last_modified": "2026-11-17T00:00:00Z"
+    }
+  ]
+}

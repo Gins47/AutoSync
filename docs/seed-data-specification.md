@@ -2,11 +2,11 @@
 
 ## Scope and distribution
 
-Generate deterministic, explicitly synthetic German-market listings: 100 per provider, with 20 each for BMW, Audi, Mercedes-Benz, Tesla and Volkswagen, and 50 `NEUWAGEN` and 50 `JAHRESWAGEN` per provider. Use a fixed seed and the agreed reference date, initially 2026-11-17. Prices and specifications are illustrative, not verified market data. No real VINs or personal data may be used. Models, model years, fuel, transmission, registration, mileage and prices must form plausible combinations.
+Generate deterministic, explicitly synthetic German-market listings: 100 per provider, with 20 each for BMW, Audi, Mercedes-Benz, Tesla and Volkswagen, and 50 `NEUWAGEN` and 50 `JAHRESWAGEN` per provider. Use a fixed seed and the agreed reference date, initially 2026-11-17. Prices and specifications are illustrative, not verified market data. VINs are fictional and generated, not sourced from actual vehicles, but an accidental match with a real VIN cannot be ruled out. No personal data may be used. Models, model years, fuel, transmission, registration, mileage and prices must form plausible combinations.
 
 ## Examples
 
-These are structural examples, not baseline data or a proposed final generator output. Their timestamps are illustrative and do not set the dataset reference date. Provider B's sample registration predates the roughly one-year baseline window; generated Jahreswagen must meet the reference-date rule below. The example VIN-shaped strings have not been verified as synthetic or collision-free; they must not be copied into generated data without an agreed safe strategy.
+These are structural examples, not baseline data or generator output. Their timestamps are illustrative and do not set the dataset reference date. Provider B's sample registration predates the roughly one-year baseline window; generated Jahreswagen must meet the reference-date rule below. The example VIN-shaped strings have not been verified as collision-free and are not used by the generator.
 
 ### Provider A — flat listing
 
@@ -107,7 +107,7 @@ All fields below are mandatory unless described as nullable or optional. Strings
 | Meaning | Provider A | Provider B | Type and validation |
 | --- | --- | --- | --- |
 | External listing ID | `id` | `listing_id` | Stable nonempty string; unique within its provider. It identifies a listing, not a physical vehicle. |
-| VIN-shaped identifier | `vin` | `vehicle.vin` | Required 17-character uppercase VIN-format string, excluding I, O and Q; synthetic-only strategy remains open below. Never infer cross-provider identity. |
+| VIN-shaped identifier | `vin` | `vehicle.vin` | Required fictional 17-character uppercase VIN-format string, excluding I, O and Q. Accidental matches to real VINs cannot be excluded; do not infer cross-provider identity. |
 | Manufacturer | `brand` | `vehicle.make` | One of `BMW`, `Audi`, `Mercedes-Benz`, `Tesla`, `Volkswagen`. |
 | Model | `model` | `vehicle.model_name` | Plausible manufacturer/model/powertrain combination; use the project catalogue as seed candidates. |
 | Model year | `model_year` | `vehicle.year` | Integer plausible relative to model and fixed reference date. |
@@ -131,6 +131,8 @@ Use fictional dealer names without personal information. Dealer identity is prov
 
 Seed the generator and any Faker usage; do not read wall-clock time or unseeded random state. Stable inputs, IDs, ordering and serialization must produce byte-identical JSON on repeat generation. Record generator version and assumptions as appropriate; keep generated baseline snapshots immutable. Independently resettable fixtures or controlled API behavior supply price, mileage, availability, dealer and location changes; new and removed listings; duplicate external IDs; malformed records; stale timestamps; and incomplete responses. Never modify baseline JSON to produce a scenario.
 
+Use seed `42`, derive timestamps from the fixed reference date, and serialize as UTF-8 JSON with two-space indentation and a final newline. Use realistic vehicle combinations and document the illustrative assumptions behind chosen ranges; do not present synthetic prices as verified market data.
+
 ## File ownership
 
 ```text
@@ -140,11 +142,8 @@ scripts/generate_vehicles.py
 docs/seed-data-specification.md
 ```
 
-The generator is planned for iteration 002. Each provider owns its dataset and remains independently executable. AutoSync obtains listings over the documented HTTP API, never by reading provider JSON files or importing provider internals.
+Each provider owns its dataset and remains independently executable. AutoSync obtains listings over the documented HTTP API, never by reading provider JSON files or importing provider internals. From the repository root, regenerate both baselines with `apps/provider-a/.venv/bin/python scripts/generate_vehicles.py`; this uses that project's installed Pydantic and overwrites the generated baseline files. Run the focused tests with `apps/provider-a/.venv/bin/python -m pytest scripts/tests/test_seed_data.py -q`.
 
-## Open design questions
+## Generation assumptions
 
-- Agree a VIN-shaped synthetic identifier scheme that cannot be confused with or inadvertently match a real VIN while retaining useful format validation. Realistic manufacturer prefixes do not establish that a value is synthetic. Until resolved, the example strings are illustrative only; no generation strategy is approved.
-- Agree concrete registration, mileage, model-year, price and dealer/location validation boundaries before implementation, including the precise interpretation of “roughly one year”.
-- Agree the fixed seed, deterministic timestamp derivation, generation dependencies and canonical JSON serialization. Faker output can vary across versions and locales; pinning or another explicit reproducibility policy is needed.
-- The requested Provider B shape uses `pricing` and `vehicle.odometer`, replacing the earlier `price` and top-level `odometer` contract. Confirm whether the future HTTP API exposes this shape directly or uses a separate documented transformation; do not silently implement both.
+The generator uses model-specific illustrative base prices with a ±2,000 EUR variation and a 5,000 EUR reduction for Jahreswagen. New-car mileage is 0–100 km; Jahreswagen registration is within 365 days of the reference date and mileage is 3,000–25,000 km. These are deterministic PoC assumptions, not verified market valuations. Curated city, postal-code and state tuples are embedded in the generator; coordinates are omitted. All baseline listings are available. Listings are ordered by catalogue and sequence, and JSON preserves the generated field order. Faker is not used. VIN validation checks the 17-character alphabet and length; it does not verify registration, manufacturer assignment or a check digit.

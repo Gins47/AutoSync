@@ -23,7 +23,7 @@ Build an production-style Python backend proof of concept that synchronizes vehi
 - Use a **fixed dataset reference date** (initially 2026-11-17) so generated data is reproducible; do not silently base test outcomes on wall-clock time.
 - Synthetic prices and configurations are **illustrative, not verified market valuations**. Keep model/powertrain combinations plausible; explicitly document assumptions.
 - An external listing ID identifies a **provider listing**, not necessarily a distinct physical vehicle. Never automatically merge across providers without a defined identity rule.
-- Never use real VINs or personal data; use clearly synthetic identifiers.
+- Use fictional VIN-format identifiers and no personal data. Generated VINs are synthetic, but an accidental match with a real VIN cannot be ruled out.
 
 ## Initial model catalogue (seed candidates)
 
@@ -47,7 +47,7 @@ Scenario fixtures must be deterministic and independently resettable.
 
 ## Non-goals for v1
 
-Live marketplace scraping, real provider credentials, real VINs, ML-based pricing, cross-provider vehicle identity matching, payments, auctions, multi-tenant authorization, Kubernetes, and always-on cloud hosting.
+Live marketplace scraping, real provider credentials, intentionally sourced real VINs, ML-based pricing, cross-provider vehicle identity matching, payments, auctions, multi-tenant authorization, Kubernetes, and always-on cloud hosting.
 
 ## Definition of done
 
