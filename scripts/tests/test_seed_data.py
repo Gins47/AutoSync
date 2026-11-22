@@ -59,3 +59,13 @@ def test_provider_datasets_contract_and_distributions() -> None:
             if not a:
                 assert item["pricing"]["currency"] == "EUR" and vehicle["odometer"]["unit"] == "km"
                 assert item["status"] in {"active", "reserved", "sold"}
+
+
+def test_vins_are_independent_across_providers() -> None:
+    provider_a, provider_b = [
+        json.loads((ROOT / path).read_text(encoding="utf-8"))["vehicles"]
+        for path in PATHS
+    ]
+    vins_a = {item["vin"] for item in provider_a}
+    vins_b = {item["vehicle"]["vin"] for item in provider_b}
+    assert vins_a.isdisjoint(vins_b)

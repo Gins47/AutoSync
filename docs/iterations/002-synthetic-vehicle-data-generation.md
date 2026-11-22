@@ -1,5 +1,7 @@
 # Iteration 002 — Synthetic Vehicle Data Generation
 
+**Status: Complete.** The baseline datasets and focused reproducibility, distribution and cross-provider independence tests are in place.
+
 - [x] Define the synthetic vehicle data specification.
 - [x] Resolve the synthetic VIN-shaped identifier strategy and other open generation decisions in the [seed-data specification](../seed-data-specification.md) before implementing the generator.
 - [x] Implement a deterministic generator.

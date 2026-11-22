@@ -113,6 +113,10 @@ def make_listing(provider: str, brand: str, index: int, rng: random.Random) -> L
     city, postal_code, state = LOCATIONS[(index + brand_index) % len(LOCATIONS)]
     prefix = "PA" if provider == "provider_a" else "PB"
     ordinal = brand_index * 20 + index + 1
+    # Provider-specific ranges keep fictional vehicle identities independent.
+    vin_number = ordinal + (0 if is_new else 1000)
+    if provider == "provider_b":
+        vin_number += 10000
     dealer_number = (ordinal - 1) % 8 + 1
     registered = (
         None
@@ -121,7 +125,7 @@ def make_listing(provider: str, brand: str, index: int, rng: random.Random) -> L
     )
     return Listing(
         id=f"{prefix}-{ordinal:04d}",
-        vin=f"{WMI[brand]}{ordinal + (0 if is_new else 1000):014d}",
+        vin=f"{WMI[brand]}{vin_number:014d}",
         brand=brand,
         model=model,
         model_year=2026 if is_new else date.fromisoformat(registered).year,

@@ -2,6 +2,6 @@
 
 **Completed iteration:** [001 — Development environment and project initialization](iterations/001-development-environment-and-project-initialization.md). All three applications started independently; PostgreSQL and Redis reported healthy.
 
-**Current iteration:** [002 — Synthetic vehicle data generation](iterations/002-synthetic-vehicle-data-generation.md) — checkpoints implemented and focused tests passed.
+**Completed iteration:** [002 — Synthetic vehicle data generation](iterations/002-synthetic-vehicle-data-generation.md). Both deterministic datasets and their focused tests are in place.
 
-**Current checkpoint:** Review the generated datasets and [generation assumptions](seed-data-specification.md). Fictional VINs follow the 17-character format but may coincidentally match real VINs.
+**Next iteration:** [003 — Mock provider APIs](iterations/003-mock-provider-apis.md) — not started.
