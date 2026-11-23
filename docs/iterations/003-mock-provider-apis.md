@@ -1,11 +1,13 @@
 # Iteration 003 — Mock Provider APIs
 
-- [ ] Implement Provider A's page-based API.
-- [ ] Implement Provider B's cursor-based API.
-- [ ] Load the generated datasets.
-- [ ] Implement the documented response schemas.
-- [ ] Add simulated rate limiting and configurable error responses.
-- [ ] Add pagination and contract tests.
+**Status: Complete.** Both providers serve their full inventories through their respective pagination mechanisms. The simulated concurrency and schema-validation limitations are tracked in [project status](../STATUS.md).
+
+- [x] Implement Provider A's page-based API.
+- [x] Implement Provider B's cursor-based API.
+- [x] Load the generated datasets.
+- [x] Implement the documented response schemas.
+- [x] Add simulated rate limiting and configurable error responses.
+- [x] Add pagination and contract tests.
 
 **Acceptance criteria:** Both provider APIs independently serve all their listings through their respective pagination mechanisms.
 
