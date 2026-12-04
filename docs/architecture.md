@@ -19,7 +19,7 @@ autosync/
 │   │   ├── pyproject.toml
 │   │   ├── uv.lock
 │   │   ├── .python-version
-│   │   ├── src/autosync/
+│   │   ├── src/
 │   │   │   ├── main.py
 │   │   │   ├── api/
 │   │   │   │   ├── dependencies.py
