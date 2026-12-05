@@ -22,6 +22,8 @@ Before implementing reconciliation, agree on snapshot consistency, invalid-recor
 
 ## Data model (initial)
 
+See the [iteration 004 database design](database-design.md) for the agreed initial table responsibilities and constraints.
+
 - `providers`: identity, adapter configuration, enabled status.
 - `vehicles`: normalized physical vehicle attributes where appropriate; avoid premature cross-provider identity matching.
 - `provider_listings`: external IDs, vehicle references, price, availability, source version/timestamp, last-seen run.

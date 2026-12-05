@@ -1,5 +1,7 @@
 # Iteration 004 — AutoSync Database and Domain Models
 
+The [database design](../architecture/database-design.md) records agreed table responsibilities and integrity rules; operation-key lifecycle and detailed schema decisions remain open.
+
 - [ ] Design PostgreSQL tables for providers, vehicles, provider listings, sync runs, and sync errors.
 - [ ] Implement SQLAlchemy models and Alembic migrations.
 - [ ] Add unique constraints, foreign keys, and indexes.
