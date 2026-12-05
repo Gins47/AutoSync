@@ -24,6 +24,9 @@ htmlcov/
 build/
 dist/
 
+# Alembic migration scripts, configuration and templates are tracked.
+# Its Python bytecode and cache directories are covered by the rules above.
+
 # Node dependencies, caches and build output
 node_modules/
 .vite/
