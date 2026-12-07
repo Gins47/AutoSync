@@ -16,6 +16,18 @@ the caller owns each transaction.
 Run the tests with `uv run pytest`.
 
 Alembic uses the same `DATABASE_URL` for migrations. From this directory, check
-the current database revision with `uv run alembic current`. No application
-migrations have been created yet. Future SQLAlchemy models must inherit from
-`src.db.base.Base` and be imported in `migrations/env.py` for autogeneration.
+the current database revision with `uv run alembic current` and apply migrations
+with `uv run alembic upgrade head`. Models must inherit from `src.db.base.Base`
+and be imported in `migrations/env.py` for autogeneration.
+
+The separate disposable PostgreSQL test container is available on port 55432
+for database-backed tests. From this directory, start and stop it with:
+
+```sh
+docker compose -f compose.test.yaml up -d --wait
+docker compose -f compose.test.yaml down
+```
+
+The container stores its database in temporary memory, not the development
+database volume. Database-backed tests still need to be configured to use it;
+the existing test suite does not connect to this container.

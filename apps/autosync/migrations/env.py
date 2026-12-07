@@ -5,6 +5,7 @@ from logging.config import fileConfig
 from alembic import context
 
 from src.core.config import config as settings
+from src.db import models  # noqa: F401 -- register models for autogeneration
 from src.db.base import Base
 from src.db.session import engine
 

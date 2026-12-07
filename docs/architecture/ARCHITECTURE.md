@@ -16,7 +16,7 @@ Recommended availability values: `AVAILABLE`, `RESERVED`, `SOLD`. Store provider
 4. Upsert by unique `(provider_id, external_id)`; distinguish inserted, updated, unchanged, invalid.
 5. Reject stale updates according to a documented provider-version/timestamp policy.
 6. Reconcile missing listings **only after a complete, successful full snapshot**; never mark records sold merely because a partial sync failed.
-7. Persist run counts, errors, checkpoints, and finish status for audit and UI.
+7. Persist run counts, errors, and finish status for audit and UI.
 
 Before implementing reconciliation, agree on snapshot consistency, invalid-record handling, missing-listing semantics, equal timestamps and conflicting duplicates, and overlapping-run policy. These decisions remain open.
 
@@ -27,7 +27,7 @@ See the [iteration 004 database design](database-design.md) for the agreed initi
 - `providers`: identity, adapter configuration, enabled status.
 - `vehicles`: normalized physical vehicle attributes where appropriate; avoid premature cross-provider identity matching.
 - `provider_listings`: external IDs, vehicle references, price, availability, source version/timestamp, last-seen run.
-- `sync_runs`: provider, start/end timestamps, status, counts, checkpoint metadata.
+- `sync_runs`: provider, start/end timestamps, status and counts.
 - `sync_errors`: run, external listing reference, error category, safe diagnostic details.
 
 Enforce foreign keys, check constraints (nonnegative price/mileage), and unique `(provider_id, external_id)`. Make database writes transactional and replay-safe.
